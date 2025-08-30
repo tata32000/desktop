@@ -542,7 +542,6 @@ var gZenCompactModeManager = {
             ) {
               return;
             }
-            target.setAttribute('zen-has-hover', 'true');
           });
         }, this.HOVER_HACK_DELAY);
       };
